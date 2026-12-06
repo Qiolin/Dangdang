@@ -1,0 +1,27 @@
+[
+    {
+        "Author":  "BagMaster",
+        "Name":  "背包整理大师",
+        "InternalName":  "BagMaster",
+        "AssemblyVersion":  "1.0.0.5",
+        "DalamudApiLevel":  15,
+        "ApplicableVersion":  "any",
+        "Punchline":  "智能合并背包物品至雇员、历代肝武/绝武/深武与专项材料归档、跨雇员去重整理",
+        "Description":  "面向 FF14 国服的召唤铃背包整理插件：优先读取 Allagan Tools 雇员缓存，提供召唤铃吸附悬浮窗，一键按规则将主背包物品合并存入对应雇员（绝不触碰兵装库与套装）。输入 /背包大师 打开设置。",
+        "RepoUrl":  "https://github.com/Qiolin/Dangdang",
+        "Tags":  [
+                     "inventory",
+                     "retainer",
+                     "organizer",
+                     "bag"
+                 ],
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/Qiolin/Dangdang/main/BagMaster/latest.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/Qiolin/Dangdang/main/BagMaster/latest.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/Qiolin/Dangdang/main/BagMaster/latest.zip",
+        "LastUpdate":  1796571954,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "LoadRequiredState":  0,
+        "CanUnloadAsync":  false
+    }
+]
