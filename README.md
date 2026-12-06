@@ -15,4 +15,4 @@ https://raw.githubusercontent.com/Qiolin/Dangdang/main/pluginmaster.json
 - 强烈建议同时安装 **Allagan Tools（InventoryTools）**，打开召唤铃时可直接读取雇员缓存，无需遍历全部雇员。
 - 日常使用召唤铃旁悬浮窗即可；聊天栏输入 /背包大师 打开完整设置。
 
-> 当前收录版本：BagMaster v1.0.0.5 · Dalamud API 15
+> 当前收录版本：BagMaster v1.0.0.6 · Dalamud API 15
